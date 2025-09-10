@@ -1,1 +1,1 @@
-# EECS1030_lab2_Burkey
+File for Java saying Hello World
